@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kebab Syifa | Slipi Jakarta Barat</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f7f7;
+            color: #333;
+        }
+        header {
+            background: #c62828;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        header p {
+            margin-top: 8px;
+        }
+        .container {
+            padding: 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #c62828;
+            border-bottom: 2px solid #c62828;
+            padding-bottom: 5px;
+        }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px dashed #ccc;
+        }
+        .menu-item span {
+            font-weight: bold;
+        }
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            margin: 10px 5px 0 0;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+        .btn-instagram {
+            background: #E1306C;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #333;
+            color: white;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🌯 Kebab Syifa</h1>
+    <p>Kebab Lezat • Halal • Harga Bersahabat</p>
+    <p>📍 Slipi, Jakarta Barat</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Tentang Kami</h2>
+        <p>
+            Kebab Syifa hadir untuk Anda yang ingin menikmati kebab lezat, halal,
+            dan mengenyangkan dengan harga terjangkau. Cocok untuk semua kalangan.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Daftar Menu</h2>
+
+        <div class="menu-item">
+            <div>Kebab Mini Original</div>
+            <span>Rp10.000</span>
+        </div>
+        <div class="menu-item">
+            <div>Kebab Mini Cheese</div>
+            <span>Rp12.000</span>
+        </div>
+        <div class="menu-item">
+            <div>Kebab Ayam Original</div>
+            <span>Rp15.000</span>
+        </div>
+        <div class="menu-item">
+            <div>Kebab Ayam BBQ</div>
+            <span>Rp17.000</span>
+        </div>
+        <div class="menu-item">
+            <div>Kebab Pedas Nampol</div>
+            <span>Rp18.000</span>
+        </div>
+        <div class="menu-item">
+            <div>Kebab Daging Sapi</div>
+            <span>Rp20.000</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Pesan Online</h2>
+        <p>Pesan sekarang lewat WhatsApp atau Instagram:</p>
+
+        <!-- GANTI NOMOR WA & USERNAME IG -->
+        <a class="btn" href="https://wa.me/628xxxxxxxxxx" target="_blank">
+            💬 Pesan via WhatsApp
+        </a>
+
+        <a class="btn btn-instagram" href="https://instagram.com/kebabsyifa" target="_blank">
+            📷 Instagram Kebab Syifa
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Kebab Syifa | Slipi, Jakarta Barat
+</footer>
+
+</body>
+</html>
